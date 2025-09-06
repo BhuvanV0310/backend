@@ -1,0 +1,53 @@
+{% macro sidebar(active_page, user_role) %}
+<!-- Sidebar using Bootstrap 5 -->
+<nav class="d-flex flex-column bg-light vh-100 p-3 sidebar shadow" style="width:260px;">
+    <div class="mb-4 text-center">
+        <span class="fs-4 fw-bold">Company Portal</span>
+    </div>
+    <ul class="nav nav-pills flex-column mb-auto">
+        <li class="nav-item">
+            <a href="{{ url_for('dashboard') }}" class="nav-link {% if active_page == 'dashboard' %}active{% endif %}">
+                <i class="bi bi-house"></i> Dashboard
+            </a>
+        </li>
+        {% if user_role == 'admin' %}
+        <li>
+            <a class="nav-link dropdown-toggle {% if active_page in ['add_branch', 'list_branch'] %}active{% endif %}" data-bs-toggle="collapse" href="#branchMenu" role="button" aria-expanded="{{ 'true' if active_page in ['add_branch', 'list_branch'] else 'false' }}" aria-controls="branchMenu">
+                <i class="bi bi-diagram-3"></i> Branch Management
+            </a>
+            <div class="collapse {% if active_page in ['add_branch', 'list_branch'] %}show{% endif %}" id="branchMenu">
+                <ul class="nav flex-column ms-3">
+                    <li><a href="{{ url_for('add_branch') }}" class="nav-link {% if active_page == 'add_branch' %}active{% endif %}">Add Branch</a></li>
+                    <li><a href="{{ url_for('list_branch') }}" class="nav-link {% if active_page == 'list_branch' %}active{% endif %}">List Branch</a></li>
+                </ul>
+            </div>
+        </li>
+        {% endif %}
+        <li>
+            <a class="nav-link dropdown-toggle {% if active_page in ['add_plan', 'list_plan'] %}active{% endif %}" data-bs-toggle="collapse" href="#planMenu" role="button" aria-expanded="{{ 'true' if active_page in ['add_plan', 'list_plan'] else 'false' }}" aria-controls="planMenu">
+                <i class="bi bi-file-earmark-text"></i> Plan Management
+            </a>
+            <div class="collapse {% if active_page in ['add_plan', 'list_plan'] %}show{% endif %}" id="planMenu">
+                <ul class="nav flex-column ms-3">
+                    {% if user_role == 'admin' %}
+                    <li><a href="{{ url_for('add_plan') }}" class="nav-link {% if active_page == 'add_plan' %}active{% endif %}">Add Plan</a></li>
+                    {% endif %}
+                    <li><a href="{{ url_for('list_plan') }}" class="nav-link {% if active_page == 'list_plan' %}active{% endif %}">List Plan</a></li>
+                </ul>
+            </div>
+        </li>
+        <li>
+            <a class="nav-link dropdown-toggle {% if active_page in ['list_payment', 'pending_payment', 'cancelled_payment'] %}active{% endif %}" data-bs-toggle="collapse" href="#paymentMenu" role="button" aria-expanded="{{ 'true' if active_page in ['list_payment', 'pending_payment', 'cancelled_payment'] else 'false' }}" aria-controls="paymentMenu">
+                <i class="bi bi-credit-card"></i> Payment History
+            </a>
+            <div class="collapse {% if active_page in ['list_payment', 'pending_payment', 'cancelled_payment'] %}show{% endif %}" id="paymentMenu">
+                <ul class="nav flex-column ms-3">
+                    <li><a href="{{ url_for('list_payment') }}" class="nav-link {% if active_page == 'list_payment' %}active{% endif %}">List Payment</a></li>
+                    <li><a href="{{ url_for('pending_payment') }}" class="nav-link {% if active_page == 'pending_payment' %}active{% endif %}">Pending Payment</a></li>
+                    <li><a href="{{ url_for('cancelled_payment') }}" class="nav-link {% if active_page == 'cancelled_payment' %}active{% endif %}">Cancelled Payment</a></li>
+                </ul>
+            </div>
+        </li>
+    </ul>
+</nav>
+{% endmacro %}

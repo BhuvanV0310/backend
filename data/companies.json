@@ -1,0 +1,26 @@
+[
+    {
+        "contact_name": "Bhuvan Verma",
+        "contact_email": "vermabhuvan0310@gmail.com",
+        "contact_number": "09560672201",
+        "organization_name": "Domino's",
+        "organization_email": "",
+        "password": "12345"
+    },
+    {
+        "contact_name": "Bhuvan Verma",
+        "contact_email": "vermabhuvan003@gmail.com",
+        "contact_number": "09560672201",
+        "organization_name": "Pnb",
+        "organization_email": "",
+        "password": "12345"
+    },
+    {
+        "contact_name": "vanshika",
+        "contact_email": "vs7882866@gmail.com",
+        "contact_number": "8851297371",
+        "organization_name": "kfc",
+        "organization_email": "",
+        "password": "1234"
+    }
+]

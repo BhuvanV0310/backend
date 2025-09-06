@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Domino's Dwarka",
+        "location": "https://www.google.com/maps/dir//638,+P,+Domino's+Pizza+%7C+Sector+7,+Dwarka,+Ground+Floor,+Plot+No+F-637,+New+Delhi,+Delhi,+110077/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x390d1b97e9d30a99:0xbefdc1d429371a74?sa=X&ved=1t:57443&ictx=111",
+        "review_link": "https://maps.google.com/maps?cid=13762369153282808436",
+        "contact_no": "1800 208 1234",
+        "company_contact_email": "vermabhuvan0310@gmail.com"
+    },
+    {
+        "name": "PnB Dwarka",
+        "location": "dwarka sec 7",
+        "review_link": "https://maps.google.com/maps?cid=13762369153282808436",
+        "contact_no": "123345677",
+        "company_contact_email": "vermabhuvan003@gmail.com"
+    },
+    {
+        "name": "kfc ggn",
+        "location": "ggn",
+        "review_link": "estryvfgybnhjrdtfbhuji",
+        "contact_no": "123456789",
+        "company_contact_email": "vs7882866@gmail.com"
+    }
+]
